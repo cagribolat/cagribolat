@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="right">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=cagribolat&label=Profile%20Views&color=6366f1&style=flat-square" alt="views" />
 </p>
 
